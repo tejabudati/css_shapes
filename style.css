@@ -1,0 +1,27 @@
+.container{
+    background-color: green;
+    height: 250px;
+    width: 500px;
+    margin-top: 200px;
+    margin-left: 380px;
+    position: relative;
+}
+.square{
+    background-color: white;
+    height: 200px;
+    width: 200px;
+    margin-left: 150px;
+    margin-bottom: 200px;
+    margin-top: -80px;
+    border-radius: 200px;
+    position: absolute;
+}
+.roundcontainer{
+    background-color: orange;
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    margin-top: 25px;
+    margin-left: 25px;
+    border-radius: 200px;
+}
